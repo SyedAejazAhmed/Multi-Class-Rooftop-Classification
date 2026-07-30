@@ -1,0 +1,8 @@
+torchsummary
+notebook
+timm
+scikit-learn
+pandas
+matplotlib
+seaborn
+numpy
