@@ -29,3 +29,4 @@ Thumbs.db
 *.png
 *.pth
 Paper/
+*.tmp

@@ -102,3 +102,8 @@ The root dependency files cover the general scientific Python stack and the PyTo
 - [Model Dataset 3](Model%20Dataset%203/)
 - [Main paper workspace](Paper/Multi-Class%20Rooftop%20Classification%20Using%20Deep%20Neural%20Network%20Models%20with%20a%20GeoAI%20and%20Explainable%20AI/)
 - [Frontend app](frontend/)
+
+
+dataset 1 - https://github.com/loosgagnet/Building-detection-and-roof-type-recognition
+
+dataset 2 - https://www.kaggle.com/datasets/aqibrehmanpirzada/nwpuresisc45?resource=download
