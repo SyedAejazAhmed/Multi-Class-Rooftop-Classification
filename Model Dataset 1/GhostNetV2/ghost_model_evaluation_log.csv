@@ -1,0 +1,2 @@
+model,loss,accuracy,precision,recall,f1_score,roc_auc_ovr,checkpoint
+ResidualGhostNet,0.00868158072251759,0.9979296066252588,0.9979296066252589,0.9979253112033195,0.997920995674504,0.9999645728329639,/run/media/aejaz/New Volume/Projects/Rooftop Classification/Model Dataset 1/GhostNetV2/best_ghost_residual_epoch_12.pth
