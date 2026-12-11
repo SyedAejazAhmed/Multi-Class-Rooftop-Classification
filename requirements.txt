@@ -6,3 +6,6 @@ pandas
 matplotlib
 seaborn
 numpy
+grad-cam
+torchvision
+torchmetrics
