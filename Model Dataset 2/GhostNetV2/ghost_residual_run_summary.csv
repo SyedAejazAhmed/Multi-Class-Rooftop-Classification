@@ -1,2 +1,2 @@
 Best Checkpoint,Best Val Accuracy,Training Log CSV
-best_ghost_residual_epoch_45.pth,85.87301587301587,ghost_residual_training_log.csv
+best_ghost_residual_epoch_50.pth,84.03174603174604,ghost_residual_training_log.csv
